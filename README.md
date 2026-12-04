@@ -12,6 +12,29 @@ MCP server for Prometheus Alertmanager. Exposes alert listing and silence manage
 | `create_silence` | Create a new silence with matchers, author, comment, and duration |
 | `delete_silence` | Expire (delete) a silence by ID |
 
+## Installation
+
+### mise
+
+Install the binary from GitHub releases with the [mise](https://mise.jdx.dev) `github` backend:
+
+```bash
+mise use -g github:zekker6/mcp-alertmanager@latest
+```
+
+To pin a version in a project instead, add it to `mise.toml`:
+
+```toml
+[tools]
+"github:zekker6/mcp-alertmanager" = "1.0.2"
+```
+
+Verify the installation:
+
+```bash
+mcp-alertmanager -h
+```
+
 ## Usage
 
 ### stdio mode (default)
