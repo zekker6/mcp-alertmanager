@@ -3,7 +3,7 @@ module github.com/zekker6/mcp-alertmanager
 go 1.26.0
 
 require (
-	github.com/mark3labs/mcp-go v1.8.0
+	github.com/mark3labs/mcp-go v1.9.0
 	go.uber.org/zap v1.28.0
 )
 
@@ -15,4 +15,5 @@ require (
 	github.com/yosida95/uritemplate/v3 v3.0.2 // indirect
 	go.uber.org/multierr v1.11.0 // indirect
 	golang.org/x/text v0.44.0 // indirect
+	golang.org/x/time v0.14.0 // indirect
 )
